@@ -5,7 +5,8 @@ Tener una cuenta de Innovaccion y validar la cuenta por primera ocasión(Le asig
 1. Crear la cuenta de Azure con el correo de Innovaccion y que te darán 100dll para ocupar en el entrenamiento.
 
 [Ver el correo de como crear la cuenta de AZURE](https://www.youtube.com/watch?v=7AktCi6YM10)
-NOTAS:
+
+**NOTAS**:
 
 2. Entrar al RETO en donde viene un contador de días para hacer los 6 módulos para prepararse al examen 
 
